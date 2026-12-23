@@ -1,0 +1,22 @@
+# Settings of the PLARCH atlas. Read by tools/build_atlas.py.
+id: plarch
+short: "PLARCH"
+name: "Workshop on Programming Languages for Architecture"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLARCH_atlas
+site: https://atlas-science.github.io/PLARCH_atlas/
+intro: >-
+  Every circle is a person who took part in PLARCH, the Workshop on Programming Languages for Architecture:
+  a workshop where people who design programming languages meet people who design processors.
+  It met with PLDI and ISCA (the International Symposium on Computer Architecture) in 2023.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pldi23.sigplan.org/home/plarch-2023).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2023, and later meetings.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

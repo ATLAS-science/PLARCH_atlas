@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Programme,,,,plarch2023.txt
+1,2023,talk,Generate Compilers from Hardware Models!,Gus Henry Smith; Benjamin Kushigian; Vishal Canumalla; Andrew Cheung; René Just; Zachary Tatlock,Programme,,plarch2023.txt
+1,2023,talk,Semi-Automated Translation of a Formal ISA Specification to Hardware,Harlan Kringen; Zachary D. Sisco; Jonathan Balkind; Timothy Sherwood; Ben Hardekopf,Programme,,plarch2023.txt
+1,2023,talk,Leakage models are a leaky abstraction: the case for cycle-level verification of constant-time cryptography,Anish Athalye; M. Frans Kaashoek; Nickolai Zeldovich; Joseph Tassarotti,Programme,,plarch2023.txt
+1,2023,talk,Hardware-Software Codesign for Mitigating Spectre,Nicholas Mosier; Kate Eselius; Hamed Nemati; John C. Mitchell; Caroline Trippel,Programme,,plarch2023.txt
+1,2023,talk,Hardware Verification of Timing Side Channel Freedom in the Spectre Era,Stella Lau; Thomas Bourgeat; Clément Pit-Claudel; Adam Chlipala,Programme,,plarch2023.txt
+1,2023,talk,Tags: A Framework for Distributed Event Ordering,Paul Mure; Nathan Zhang; Caroline Trippel; Kunle Olukotun,Programme,,plarch2023.txt
+1,2023,talk,Stellar: A DSL to Build and Explore Sparse Accelerators,Hasan Genc; Hansung Kim; Prashanth Ganesh; Yakun Sophia Shao,Programme,,plarch2023.txt
+1,2023,talk,PEak: A Single Source of Truth for Hardware Design and Verification,Caleb Donovick; Ross Daly; Jackson Melchert; Leonard Truong; Priyanka Raina; Pat Hanrahan; Clark Barrett,Programme,,plarch2023.txt
+1,2023,talk,Challenges with Hardware-Software Co-design for Sparse Machine Learning on Streaming Dataflow,Rubens Lacouture; Olivia Hsu; Kunle Olukotun; Fredrik Kjolstad,Programme,,plarch2023.txt
+1,2023,talk,They're the same picture: a software-verification flow adapted for hardware verification,Andreas Lööw; Magnus O. Myreen,Programme,,plarch2023.txt
+1,2023,talk,Design for Hardware Memory Model Verification,Yao Hsiao; Yasas Seneviratne; Tommy Tracy II; Kevin Skadron; Caroline Trippel,Programme,,plarch2023.txt
+1,2023,talk,Nerv: Probabilistic Dynamic Partial Order Reduction for Hardware,Tianrui Wei; Shangyin Tan; Koushik Sen; Krste Asanovic,Programme,,plarch2023.txt
+1,2023,talk,NFC: Next-generation Formal verification for high performance Caches,Tianrui Wei; Jerry Zhao; Krste Asanovic,Programme,,plarch2023.txt
+1,2023,talk,"Sandia's Formal Hardware Design and Verification, Present and Future",Noah Evans,Programme,,plarch2023.txt
+1,2023,talk,Silver Oak: Hardware Software Co-Design and Co-Verification in Coq,Ben Blaxill; Samuel Grütter; Jade Philipoom; Satnam Singh,Programme,,plarch2023.txt
+1,2023,talk,Novel Numerical Hardware Design Methodology - From machine readable specification to optimized RTL,Theo Drane; Bill Zorn; Samuel Coward,Programme,,plarch2023.txt
+1,2023,talk,Mixed-Abstraction HDLs and A Discussion on Other Aspects of HDL Design,Vighnesh Iyer; Borivoje Nikolic,Programme,,plarch2023.txt
+1,2023,talk,New Embedded DSLs for Hardware Design and Verification,Vighnesh Iyer; Kevin Laeufer; Young-Jin Park; Rohit Agarwal; Lixiang Yin; Bryan Ngo; Oliver Yu; Koushik Sen; Borivoje Nikolic,Programme,,plarch2023.txt
+1,2023,talk,Fearless Hardware Design,Rachit Nigam,Programme,,plarch2023.txt
+1,2023,talk,Library-based Compartmentalisation on CHERI,Dapeng Gao; Robert N. M. Watson,Programme,,plarch2023.txt
+1,2023,talk,Non-Newtonian Hardware Design for Longevity,Guy Wilks; Jonathan Balkind,Programme,,plarch2023.txt
+1,2023,talk,On the Generality of Matrix Multiplication,Andrew Alex; Zachary D. Sisco; Jonathan Balkind,Programme,,plarch2023.txt
+1,2023,talk,"ChatGPT, Make a Secure Malloc for me",Jeremy Singer; Zheng Wang,Programme,,plarch2023.txt
