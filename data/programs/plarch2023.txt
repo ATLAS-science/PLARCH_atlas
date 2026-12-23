@@ -1,0 +1,28 @@
+# PLARCH 2023 (1st PLARCH), held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/plarch-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Programme | 
+@talk Generate Compilers from Hardware Models! | Gus Henry Smith {Gus Henry Smith Dblpbjexicah}; Benjamin Kushigian {Benjamin Kushigian Dblpcecxgcgb}; Vishal Canumalla {Vishal Canumalla Dblpdbexjibh}; Andrew Cheung {Andrew Cheung Dblpcjaxgfeb}; René Just {René Just Dblphfxbaacj}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+@talk Semi-Automated Translation of a Formal ISA Specification to Hardware | Harlan Kringen {Harlan Kringen Dblpdcbxfiba}; Zachary D. Sisco {Zachary D. Sisco Dblpdfexbehf}; Jonathan Balkind {Jonathan Balkind Dblpbfhxcibc}; Timothy Sherwood {Timothy Sherwood Dblpcdxdhhi}; Ben Hardekopf {Ben Hardekopf Dblpijxeice}
+@talk Leakage models are a leaky abstraction: the case for cycle-level verification of constant-time cryptography | Anish Athalye {Anish Athalye Dblpcadxihja}; M. Frans Kaashoek {M. Frans Kaashoek Dblpkxmfranskaashoek}; Nickolai Zeldovich {Nickolai Zeldovich Dblpjjxfhia}; Joseph Tassarotti {Joseph Tassarotti Dblpahxbbfbf}
+@talk Hardware-Software Codesign for Mitigating Spectre | Nicholas Mosier {Nicholas Mosier Dblpdajxhaca}; Kate Eselius; Hamed Nemati {Hamed Nemati Dblpbchxeaai}; John C. Mitchell {John C. Mitchell Dblpmxjohncmitchell}; Caroline Trippel {Caroline Trippel Dblpbgcxjjjj}
+@talk Hardware Verification of Timing Side Channel Freedom in the Spectre Era | Stella Lau {Stella Lau Dblpceexidcj}; Thomas Bourgeat {Thomas Bourgeat Dblpbefxbgfc}; Clément Pit-Claudel {Clément Pit-Claudel Dblpbffxibee}; Adam Chlipala {Adam Chlipala Dblpfcxhjg}
+@talk Tags: A Framework for Distributed Event Ordering | Paul Mure {Paul Mure Dblpdccxebjj}; Nathan Zhang {Nathan Zhang Dblpcacxgghh}; Caroline Trippel {Caroline Trippel Dblpbgcxjjjj}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+@talk Stellar: A DSL to Build and Explore Sparse Accelerators | Hasan Genc {Hasan Genc Dblpcbaxdbge}; Hansung Kim {Hansung Kim Dblpeexeihbye}; Prashanth Ganesh {Prashanth Ganesh Dblpcbdxdfff}; Yakun Sophia Shao {Yakun Sophia Shao Dblpbddxjjeb}
+@talk PEak: A Single Source of Truth for Hardware Design and Verification | Caleb Donovick {Caleb Donovick Dblpbgaxaggh}; Ross Daly {Ross Daly Dblpbejxabeg}; Jackson Melchert {Jackson Melchert Dblpcbaxbhic}; Leonard Truong {Leonard Truong Dblpbhdxibje}; Priyanka Raina {Priyanka Raina Dblpbchxhhha}; Pat Hanrahan {Pat Hanrahan Dblphxpathanrahan}; Clark Barrett {Clark Barrett Dblpbxclarkwbarrett}
+@talk Challenges with Hardware-Software Co-design for Sparse Machine Learning on Streaming Dataflow | Rubens Lacouture {Rubens Lacouture Dblpddgxgeje}; Olivia Hsu {Olivia Hsu Dblpcjixdffh}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}; Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}
+@talk They're the same picture: a software-verification flow adapted for hardware verification | Andreas Lööw {Andreas Lööw Dblpcecxbjef}; Magnus O. Myreen {Magnus O. Myreen Dblpjcxcjff}
+@talk Design for Hardware Memory Model Verification | Yao Hsiao {Yao Hsiao Dblpcidxhhab}; Yasas Seneviratne {Yasas Seneviratne Dblpcjixihjg}; Tommy Tracy II {Tommy Tracy II Dblpbibxefjd}; Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}; Caroline Trippel {Caroline Trippel Dblpbgcxjjjj}
+@talk Nerv: Probabilistic Dynamic Partial Order Reduction for Hardware | Tianrui Wei {Tianrui Wei Dblpdecxicac}; Shangyin Tan {Shangyin Tan Dblpciaxfefh}; Koushik Sen {Koushik Sen Dblpaexebi}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}
+@talk NFC: Next-generation Formal verification for high performance Caches | Tianrui Wei {Tianrui Wei Dblpdecxicac}; Jerry Zhao {Jerry Zhao Dblpaixfbic}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}
+@talk Sandia's Formal Hardware Design and Verification, Present and Future | Noah Evans {Noah Evans Dblpbgxbabbi}
+@talk Silver Oak: Hardware Software Co-Design and Co-Verification in Coq | Ben Blaxill; Samuel Grütter {Samuel Grütter Dblpbhhxiafa}; Jade Philipoom {Jade Philipoom Dblpbfixfiba}; Satnam Singh {Satnam Singh Dblpdbxdfd}
+@talk Novel Numerical Hardware Design Methodology - From machine readable specification to optimized RTL | Theo Drane {Theo Drane Dblpcdxbajfe}; Bill Zorn {Bill Zorn Dblpcdcxdbdg}; Samuel Coward {Samuel Coward Dblpchdxgacg}
+@talk Mixed-Abstraction HDLs and A Discussion on Other Aspects of HDL Design | Vighnesh Iyer {Vighnesh Iyer Dblpcejxjfbg}; Borivoje Nikolic {Borivoje Nikolic Dblpeaxgjji}
+@talk New Embedded DSLs for Hardware Design and Verification | Vighnesh Iyer {Vighnesh Iyer Dblpcejxjfbg}; Kevin Laeufer {Kevin Laeufer Dblpcccxfijh}; Young-Jin Park; Rohit Agarwal {Rohit Agarwal Dblpbcjxfgee}; Lixiang Yin {Lixiang Yin Dblpdihxafha}; Bryan Ngo {Bryan Ngo Dblpdihxagaa}; Oliver Yu {Oliver Yu Dblpjaxbfjb}; Koushik Sen {Koushik Sen Dblpaexebi}; Borivoje Nikolic {Borivoje Nikolic Dblpeaxgjji}
+@talk Fearless Hardware Design | Rachit Nigam {Rachit Nigam Dblpcaaxfdgc}
+@talk Library-based Compartmentalisation on CHERI | Dapeng Gao {Dapeng Gao Dblpfaxfgaj}; Robert N. M. Watson {Robert N. M. Watson Dblphaxcbbi}
+@talk Non-Newtonian Hardware Design for Longevity | Guy Wilks {Guy Wilks Dblpebaxgccb}; Jonathan Balkind {Jonathan Balkind Dblpbfhxcibc}
+@talk On the Generality of Matrix Multiplication | Andrew Alex {Andrew Alex Dblpeacxhhaa}; Zachary D. Sisco {Zachary D. Sisco Dblpdfexbehf}; Jonathan Balkind {Jonathan Balkind Dblpbfhxcibc}
+@talk ChatGPT, Make a Secure Malloc for me | Jeremy Singer {Jeremy Singer Dblpicxcbhg}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}
